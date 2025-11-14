@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+
+header {
+  background: #00c8b4e6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+header .logo {
+  display: flex;
+  align-items: center;
+}
+
+header .logo img {
+  height: 80px;
+  margin-right: 10px;
+}
+
+header h1 {
+  font-size: 22px;
+  color: #535353;
+}
+
+.banner {
+  background: url("banner3r.jpg") no-repeat center/cover;
+  height: 600px;
+}
+
+main {
+  padding: 40px;
+  text-align: center;
+}
+
+footer {
+  background: #222;
+  color: rgb(247, 252, 0);
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+img {
+  max-width: 400px;
+  height: auto;
+  border-radius: 10px;
+
+}
+
+.contenido {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.contenido .texto {
+  flex: 1;
+  max-width: 600px;
+  text-align: left;
+}
